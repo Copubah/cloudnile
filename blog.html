@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog | cloudnile</title>
+    <meta
+      name="description"
+      content="AWS insights from cloudnile covering cost optimization, Terraform, Lambda automation, FastAPI, S3 security, multi-region resilience, and practical implementation guidance."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="cloudnile home">
+          <img class="brand-logo" src="assets/images/cloudnile-logo.png" alt="CloudNile logo" />
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a class="active" href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+          <a class="button button-sm" href="contact.html#contact-form">Book Consultation</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container narrow">
+          <p class="eyebrow">Blog</p>
+          <h1>AWS insights, implementation notes, and practical guidance from real cloud projects.</h1>
+          <p>
+            cloudnile shares hands-on AWS writing around Terraform, serverless automation, cost
+            visibility, security, resilience, and cloud operations to help teams make stronger infrastructure decisions.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Featured article</p>
+            <h2>Writing that reflects how cloudnile actually solves AWS problems.</h2>
+            <p>
+              These articles highlight practical AWS cost visibility and optimization workflows
+              using Terraform, Lambda, budgets, monitoring, secure FastAPI integrations, multi-region architecture, and reliability-minded automation.
+            </p>
+          </div>
+          <article class="featured-post">
+            <div class="featured-post-copy">
+              <p class="blog-meta">Published on DEV Community</p>
+              <h2>Automating AWS Cost Monitoring with Terraform, Lambda, and Slack</h2>
+              <p>
+                This write-up walks through a serverless AWS cost monitoring workflow that sends
+                daily spend summaries to Slack, giving teams earlier visibility into usage trends
+                and unexpected spikes without relying on manual console checks.
+              </p>
+              <div class="post-detail-grid">
+                <div>
+                  <h3>Problem</h3>
+                  <p>AWS bills can rise quietly when there is no fast, recurring way to see spend signals.</p>
+                </div>
+                <div>
+                  <h3>Solution</h3>
+                  <p>Use EventBridge, Lambda, Cost Explorer, and Slack to automate a daily reporting loop.</p>
+                </div>
+                <div>
+                  <h3>Tools</h3>
+                  <p>Terraform, AWS Lambda, EventBridge, IAM least privilege, Cost Explorer API, Slack webhooks.</p>
+                </div>
+                <div>
+                  <h3>Outcome</h3>
+                  <p>Low-cost, scalable cloud spend visibility with faster detection of unusual usage patterns.</p>
+                </div>
+              </div>
+              <div class="button-row">
+                <a
+                  class="button"
+                  href="https://dev.to/copubah/automating-aws-cost-monitoring-with-terraform-lambda-and-slack-3h2o"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Read Article
+                </a>
+                <a
+                  class="button button-secondary button-secondary-dark"
+                  href="https://github.com/Copubah/aws-cost-reporter"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Repository
+                </a>
+              </div>
+            </div>
+            <div class="featured-post-visual card-glow" aria-hidden="true">
+              <div class="diagram-cloud">
+                <div class="diagram-header">
+                  <span>Cost monitoring workflow</span>
+                  <span>Daily automation</span>
+                </div>
+                <div class="diagram-grid diagram-project">
+                  <div class="diagram-box">EventBridge</div>
+                  <div class="diagram-box">Lambda</div>
+                  <div class="diagram-box">Cost Explorer API</div>
+                  <div class="diagram-box">Slack Webhook</div>
+                  <div class="diagram-box diagram-wide">Terraform-managed serverless workflow</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="featured-post featured-post-alt">
+            <div class="featured-post-copy">
+              <p class="blog-meta">Published on DEV Community</p>
+              <h2>How to Cut AWS Costs and Maintain Reliability Without a FinOps Team</h2>
+              <p>
+                This article lays out a practical framework for controlling AWS spend without
+                undermining uptime, using automation, right-sizing, scheduled shutdowns, budgets,
+                CloudWatch alerts, and Terraform-based delivery patterns.
+              </p>
+              <div class="post-detail-grid">
+                <div>
+                  <h3>Problem</h3>
+                  <p>Growing teams often face runaway AWS bills, limited visibility, and manual cost management.</p>
+                </div>
+                <div>
+                  <h3>Solution</h3>
+                  <p>Automate non-production shutdowns, proactive budget alerts, scaling rules, and monitoring.</p>
+                </div>
+                <div>
+                  <h3>Key themes</h3>
+                  <p>FinOps-lite operations, reliability-aware savings, SRE thinking, and production-ready Terraform.</p>
+                </div>
+                <div>
+                  <h3>Outcome</h3>
+                  <p>Lower waste, stronger visibility, and more predictable AWS operations without a dedicated FinOps team.</p>
+                </div>
+              </div>
+              <div class="button-row">
+                <a
+                  class="button"
+                  href="https://dev.to/copubah/how-to-cut-aws-costs-and-maintain-reliability-without-a-finops-team-54cl"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Read Article
+                </a>
+                <a
+                  class="button button-secondary button-secondary-dark"
+                  href="https://github.com/Copubah/aws-cost-optimization-platform"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Repository
+                </a>
+              </div>
+            </div>
+            <div class="featured-post-visual card-glow" aria-hidden="true">
+              <div class="diagram-cloud">
+                <div class="diagram-header">
+                  <span>Cost and reliability platform</span>
+                  <span>Automation-first</span>
+                </div>
+                <div class="diagram-grid diagram-project">
+                  <div class="diagram-box">AWS Budgets</div>
+                  <div class="diagram-box">Lambda Schedules</div>
+                  <div class="diagram-box">CloudWatch Alarms</div>
+                  <div class="diagram-box">Auto Scaling</div>
+                  <div class="diagram-box diagram-wide">Terraform-managed cost optimization workflow</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="featured-post">
+            <div class="featured-post-copy">
+              <p class="blog-meta">Published on DEV Community</p>
+              <h2>How I Built a Secure File Upload API Using FastAPI and AWS S3 Presigned URLs</h2>
+              <p>
+                This article explores a secure file upload and download pattern where FastAPI
+                generates temporary S3 presigned URLs so clients interact directly with S3 without
+                exposing AWS credentials through the application layer.
+              </p>
+              <div class="post-detail-grid">
+                <div>
+                  <h3>Problem</h3>
+                  <p>Applications need file upload workflows that stay secure, scalable, and simple for client integrations.</p>
+                </div>
+                <div>
+                  <h3>Solution</h3>
+                  <p>Use FastAPI to issue short-lived presigned URLs and let clients upload or download directly from S3.</p>
+                </div>
+                <div>
+                  <h3>Security controls</h3>
+                  <p>Short expirations, file-type validation, least-privilege IAM, server-side encryption, logging, and monitoring.</p>
+                </div>
+                <div>
+                  <h3>Outcome</h3>
+                  <p>A cleaner cloud-native file workflow with reduced credential exposure and better scalability.</p>
+                </div>
+              </div>
+              <div class="button-row">
+                <a
+                  class="button"
+                  href="https://dev.to/copubah/how-i-built-a-secure-file-upload-api-using-fastapi-and-aws-s3-presigned-urls-7eg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Read Article
+                </a>
+                <a
+                  class="button button-secondary button-secondary-dark"
+                  href="https://github.com/Copubah/s3-presigned-url-api"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Repository
+                </a>
+              </div>
+            </div>
+            <div class="featured-post-visual card-glow" aria-hidden="true">
+              <div class="diagram-cloud">
+                <div class="diagram-header">
+                  <span>Secure upload pattern</span>
+                  <span>Presigned URL flow</span>
+                </div>
+                <div class="diagram-grid diagram-project">
+                  <div class="diagram-box">Client</div>
+                  <div class="diagram-box">FastAPI API</div>
+                  <div class="diagram-box">Presigned URL</div>
+                  <div class="diagram-box">Amazon S3</div>
+                  <div class="diagram-box diagram-wide">Short-lived, least-privilege file transfer workflow</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="featured-post featured-post-alt">
+            <div class="featured-post-copy">
+              <p class="blog-meta">Published on DEV Community</p>
+              <h2>When AWS us-east-1 Sneezes, the Internet Catches a Cold</h2>
+              <p>
+                This article focuses on AWS regional dependency risk and outlines practical ways to
+                improve resilience through multi-region deployment, Route 53 failover, cross-region
+                data replication, CloudFront caching, and regular disaster recovery testing.
+              </p>
+              <div class="post-detail-grid">
+                <div>
+                  <h3>Problem</h3>
+                  <p>Single-region workloads can create a fragile dependency where one regional outage impacts the entire application.</p>
+                </div>
+                <div>
+                  <h3>Solution</h3>
+                  <p>Design for redundancy with multi-region infrastructure, failover routing, and replicated data paths.</p>
+                </div>
+                <div>
+                  <h3>Architecture themes</h3>
+                  <p>Route 53 health checks, CloudFront, multi-AZ design, S3 replication, and globally aware database strategy.</p>
+                </div>
+                <div>
+                  <h3>Outcome</h3>
+                  <p>Reduced blast radius, better continuity during AWS incidents, and stronger disaster recovery readiness.</p>
+                </div>
+              </div>
+              <div class="button-row">
+                <a
+                  class="button"
+                  href="https://dev.to/copubah/when-aws-us-east-1-sneezes-the-internet-catches-a-cold-1n68"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Read Article
+                </a>
+                <a
+                  class="button button-secondary button-secondary-dark"
+                  href="https://github.com/Copubah/multi-region-resilient-webapp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Repository
+                </a>
+              </div>
+            </div>
+            <div class="featured-post-visual card-glow" aria-hidden="true">
+              <div class="diagram-cloud">
+                <div class="diagram-header">
+                  <span>Multi-region resilience</span>
+                  <span>Failover ready</span>
+                </div>
+                <div class="diagram-grid diagram-project">
+                  <div class="diagram-box">Route 53 Failover</div>
+                  <div class="diagram-box">CloudFront</div>
+                  <div class="diagram-box">Primary Region</div>
+                  <div class="diagram-box">Secondary Region</div>
+                  <div class="diagram-box diagram-wide">Replication, health checks, and DR-aware Terraform</div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container card-grid blog-grid">
+          <article class="info-card">
+            <p class="blog-meta">Published topic area</p>
+            <h2>Secure FastAPI and AWS integration patterns</h2>
+            <p>Presigned URL workflows, credential isolation, and application-level security practices for cloud-native APIs.</p>
+          </article>
+          <article class="info-card">
+            <p class="blog-meta">Published topic area</p>
+            <h2>Terraform patterns for resilient infrastructure delivery</h2>
+            <p>Reflected across your published AWS automation work, from cost reporting platforms to multi-region failover design.</p>
+          </article>
+          <article class="info-card">
+            <p class="blog-meta">Published topic area</p>
+            <h2>Cost optimization and resilience without unnecessary complexity</h2>
+            <p>Use monitoring, alerts, scaling, failover planning, and operational guardrails to reduce spend without creating fragility.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+      <section class="section">
+        <div class="container cta-panel">
+          <div>
+            <p class="eyebrow">Go deeper</p>
+            <h2>Want to apply these patterns to your AWS environment?</h2>
+            <p>Book a consultation and we'll review your setup against the same principles covered in these articles.</p>
+          </div>
+          <div class="button-row">
+            <a class="button" href="contact.html#contact-form">Book Consultation</a>
+            <a class="button button-secondary" href="services.html">View Services</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand brand-footer" href="index.html">
+            <img class="brand-logo brand-logo-footer" src="assets/images/cloudnile-logo.png" alt="CloudNile logo" loading="lazy" />
+          </a>
+          <p class="footer-desc">AWS cloud consulting for startups and growing businesses building secure, scalable platforms.</p>
+        </div>
+        <div>
+          <h3>Services</h3>
+          <ul>
+            <li><a href="services.html">Architecture</a></li>
+            <li><a href="services.html">DevOps</a></li>
+            <li><a href="services.html">Security</a></li>
+            <li><a href="services.html">Terraform</a></li>
+            <li><a href="services.html">Cost Optimization</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:hello@cloudnile.com">hello@cloudnile.com</a></li>
+            <li><a href="contact.html">Contact form</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>&copy; 2026 cloudnile. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
